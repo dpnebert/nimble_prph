@@ -1,0 +1,38 @@
+menu "GAMA nimBLE Peripheral"
+    menu "GATT config"
+        config SVC_ALERT_UUID
+            hex "Service Alert Characteristic UUID"
+            default 0x1811
+            help
+                UUID for the Service Change characteristic
+        config GATT_SVR_CHR_SUP_NEW_ALERT_CAT_UUID
+            hex "Supported New Alert Category Characteristic UUID"
+            default 0x2A47
+            help
+                UUID for Supported New Alert Category characteristic
+
+        config GATT_SVR_CHR_NEW_ALERT
+            hex "New Alert Characteristic UUID"
+            default 0x2A46
+            help
+                UUID for New Alert characteristic
+
+        config GATT_SVR_CHR_SUP_UNR_ALERT_CAT_UUID
+            hex "Supported Unread Alert Category Characteristic UUID"
+            default 0x2A48
+            help
+                UUID for Supported Unread Alert Category characteristic
+
+        config GATT_SVR_CHR_UNR_ALERT_STAT_UUID
+            hex "Unread Alert Status Characteristic UUID"
+            default 0x2A45
+            help
+                UUID for Unread Alert Status characteristic
+
+        config GATT_SVR_CHR_ALERT_NOT_CTRL_PT
+            hex "Alert Notification Control Point Characteristic UUID"
+            default 0x2A44
+            help
+                UUID for Alert Notification Control Point characteristic
+    endmenu
+endmenu
